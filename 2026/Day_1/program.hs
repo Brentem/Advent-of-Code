@@ -20,8 +20,6 @@ main = do
 
     -- TODO: Look into how the statement below actually works.
     let sorted = map (\l@(x:xs) -> (x,length l)) . group . sort $ input
-    let test = maximum sorted
-    let test2 = minimum sorted
 
     putStr "Answer: "
     putStrLn (show (getAnswer(getMostCommonIds sorted)))
